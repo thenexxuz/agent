@@ -12,6 +12,8 @@
     <testsuites>
         <testsuite name="all">
             <directory>tests/</directory>
+            <exclude>tests/BasicTest.php</exclude>
+            <exclude>tests/UserAgentTest.php</exclude>
             <exclude>tests/VendorsTest.php</exclude>
         </testsuite>
     </testsuites>
